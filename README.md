@@ -28,7 +28,8 @@ opened, at most six hours later.
 
 - `date`: the day in digits, the month (Tishrei, Cheshvan, Kislev, Tevet, Shevat, Adar, Adar I, Adar II, Nisan, Iyar,
   Sivan, Tammuz, Av, Elul, or in Hebrew) and the Hebrew year. Without the year it comes back every year, like a
-  yahrzeit. It shows from sunset the evening before.
+  yahrzeit. It shows from sunset the evening before. In a year with two Adars, a yearly *Adar* is shown in Adar I and a
+  yearly *Adar II* in the second.
 - `text` for plain words, or `html` for simple HTML: `<b>`, `<i>`, `<u>`, `<br>`, `<big>`, `<small>`,
   `<font color="#8A5D0C">`, `<a href="https://…">`. 600 characters at most.
 - `lang`: the words' language (`he`, `en`, `es`, …), for their direction and letters.
